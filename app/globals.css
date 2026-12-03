@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-ring: var(--ring);
+}
+
+:root {
+  color-scheme: light;
+  --background: oklch(0.99 0.006 85);
+  --foreground: oklch(0.22 0.015 55);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.015 55);
+  --border: oklch(0.88 0.012 75);
+  --muted-foreground: oklch(0.48 0.018 65);
+  --ring: oklch(0.68 0.035 65);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+}
